@@ -22,22 +22,26 @@
 3. Compute resource :
 	ec2 instance 
     ami
-	encrypted volume 
-	ec2 images
+	instance type
 	key_pair
 	security_groups
+	encrypted volume 
 
-4. relibility & scalability :
+
+4. snapshot/backup/data lifecycle manager
+
+
+5. relibility & scalability :
 	auto_scaling
 	load balancer
 
-5. Monitoring:
+6. Monitoring:
 	cloudwatch alerts
 	cloudwatch logs
 	cloudwatch eventbridge rules
 	cloudwatch x-ray & canaries
 
-6. s3 bucket:
+7. s3 bucket:
 	s3 bucket creation ["public bucket", "private bucket"] 
 	s3 bucket versioning
 	static website hosting
@@ -59,13 +63,13 @@
 	bucket inventory
 	bucket access point
 
-7. efs : elastic file system	
+8. efs : elastic file system	
 
-8. Elasticache : 
+9. Elasticache : 
 	redis oos: accept all data structure.
 	memcaching: key: value
 
-9. database :
+10. database :
 
 	DynamoDB: 
 	RDS: 	relational database service
@@ -75,7 +79,7 @@
 			backup & snapshot (manual & automatical)
 
 
-10. cloudfront: it is a Content Delivery Network (CDN) service provided by AWS.
+11. cloudfront: it is a Content Delivery Network (CDN) service provided by AWS.
 		Components of cloudfront:-
 			1. Distribution: it is the main configuration unit of CloudFront.
 			2. Origin: Origin is the original location where your application or content is hosted. 
@@ -94,7 +98,7 @@
             9. CloudFront Cache Policies:
 					
 
-11. route53 & ACM (amazon certificate manager) :
+12. route53 & ACM (amazon certificate manager) :
 	1. domain registration:
 	2. health check
 	3. hosted zones:
@@ -110,11 +114,10 @@
 		geo-proximity
 		malti-value
 
-12. Lambda service:
-13. aws cloudformation: 
+13. Lambda service:
+14. aws cloudformation: 
 
-14. KMS
-
+15. KMS
 	aws key manager
 	owner manager
 	custome key manager
@@ -123,12 +126,13 @@
 		asyncronic
 			public and private key
 
-15. cloudTrail & gaurdDuty:
-16: waf & sheild:
-17. Elastic beanstalk:
+
+16. cloudTrail & gaurdDuty:
+17: waf & sheild:
+18. Elastic beanstalk:
 
 
-18. vpc :
+19. vpc :
 	vpc 
 	subnet
 	internet gateway
@@ -136,9 +140,7 @@
 	nat gateway
 	endpoints
 	nacl
-	security group
-
-19. snapshot/backup/data lifecycle manager
+	security group 
 
 20. migration....
 
